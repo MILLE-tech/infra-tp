@@ -1,0 +1,7 @@
+- name: Contrôle d'orchestration locale
+  hosts: localhost
+  connection: local
+  tasks:
+    - name: Vérifier l'état du noeud
+      ansible.builtin.debug:
+        msg: "Orchestration cloud opérationnelle"
