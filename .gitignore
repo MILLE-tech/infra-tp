@@ -6,3 +6,6 @@ tmp/
 
 # Fichiers locaux et secrets
 .env
+config/config.yml
+*.pem
+*.key
